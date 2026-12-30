@@ -1,0 +1,14 @@
+{
+  "name": "plural21",
+  "version": "0.1.0",
+  "description": "Agent skill and CLI that checks plural forms in app translations: finds \"1 file\" shown for 21. Flutter ARB, Xcode xcstrings, ICU, i18next. Localization (i18n) QA for Claude Code, Codex and CI.",
+  "type": "module",
+  "bin": { "plural21": "plural21.mjs" },
+  "exports": "./src/check.mjs",
+  "files": ["plural21.mjs", "src", "SKILL.md"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "keywords": ["i18n", "l10n", "plural", "cldr", "icu", "flutter", "arb", "xcstrings", "i18next", "lint", "localization", "translation", "agent-skill", "claude-code"],
+  "author": "Joestarsan",
+  "license": "MIT"
+}

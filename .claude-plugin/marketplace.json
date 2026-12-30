@@ -1,0 +1,14 @@
+{
+  "name": "plural21",
+  "owner": {
+    "name": "Joestarsan"
+  },
+  "description": "Agent skill and CLI that checks plural forms in app translations: finds \"1 file\" shown for 21. Flutter ARB, Xcode xcstrings, ICU, i18next. Localization (i18n) QA for Claude Code, Codex and CI.",
+  "plugins": [
+    {
+      "name": "plural21",
+      "source": "./",
+      "description": "Agent skill and CLI that checks plural forms in app translations: finds \"1 file\" shown for 21. Flutter ARB, Xcode xcstrings, ICU, i18next. Localization (i18n) QA for Claude Code, Codex and CI."
+    }
+  ]
+}

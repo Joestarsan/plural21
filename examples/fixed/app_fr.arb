@@ -1,0 +1,7 @@
+{
+  "@@locale": "fr",
+  "filesSelected": "{count, plural, =0{Aucun fichier} one{1 fichier} other{{count} fichiers}}",
+  "trialOffer": "{days, plural, one{{days} jour gratuit, puis {price} par an} other{{days} jours gratuits, puis {price} par an}}",
+  "streak": "{count, plural, =0{Pas encore de série} one{Un jour de suite} other{{count} jours de suite}}",
+  "coins": "{count, plural, one{{count} pièce} other{{count} pièces}}"
+}
