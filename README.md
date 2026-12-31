@@ -1,8 +1,8 @@
-# plural21
+# plural21: check plural forms in app translations
 
-**An agent skill and command line tool that checks plural forms in app translations.** It finds the text that says "1 file" to someone who has 21. Works on Flutter `.arb`, Xcode `.xcstrings`, ICU and i18next `.json`, inside Claude Code, Codex, Cursor and other agents, or in CI.
+**An agent skill and command line tool for app localization (i18n).** It finds the text that says "1 file" to someone who has 21. Works on Flutter `.arb`, Xcode `.xcstrings`, ICU and i18next `.json`, inside Claude Code, Codex, Cursor and other agents, or in CI.
 
-## What goes wrong
+## Why an app says "1 file" when there are 21
 
 An open source gallery app, in Russian. You select 21 photos and press delete. It asks:
 
@@ -49,8 +49,7 @@ The agent runs the check, reads every finding and fixes the text.
 Needs Node 20 or newer. No dependencies, no API keys, nothing leaves your machine.
 
 ```bash
-git clone https://github.com/Joestarsan/plural21
-node plural21/plural21.mjs path/to/translations
+npx github:Joestarsan/plural21 path/to/translations
 ```
 
 ```
@@ -105,7 +104,7 @@ The real fix is to write `{count}` in that branch.
 
 ## What it does not do
 
-- It does not translate and does not judge the translation, only the numbers in it.
+- It does not translate and does not judge the translation, only the numbers in it. For the whole translation, with tone, glossary and a second reader, there is [say-it-native](https://github.com/Joestarsan/say-it-native). It has this check built in.
 - It looks at whole numbers from 0 to 1000. Fractions and millions are skipped.
 - I compared the main case with the real libraries: Flutter 3.50.4, FormatJS (intl-messageformat 13.1.0), i18next 25.10.10 and 27.2.17. Xcode String Catalogs follow Apple's documented rules here, not a test.
 - It checks the text, not your screens. If a number can never reach 21 in your app, the finding is harmless.
